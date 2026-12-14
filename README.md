@@ -1,25 +1,33 @@
-# DebugHero releases
+# DebugHero Homebrew tap
 
-Release archives of `debugctl` and `debugd`, the DebugHero CLI and daemon,
-for Linux and macOS (amd64 and arm64).
-
-Each release has one `tar.gz` archive for each platform and a
-`checksums.txt` file (SHA-256).
+Homebrew formula of `debugctl` and `debugd`, the DebugHero CLI and daemon,
+for macOS and Linux.
 
 ## Install
 
-1. Download the archive for your platform from
-   [Releases](../../releases/latest).
-2. Check the checksum:
+```shell
+brew install debughero-labs/tap/debughero
+```
 
-   ```shell
-   shasum -a 256 -c checksums.txt --ignore-missing
-   ```
+Start the daemon in the background (it also starts at login):
 
-3. Extract the archive and copy `debugd` and `debugctl` to a folder in your
-   `PATH`.
+```shell
+brew services start debughero
+```
+
+Then log in:
+
+```shell
+debugctl login
+```
+
+## Update
+
+```shell
+brew upgrade debughero
+brew services restart debughero
+```
 
 Documentation: https://docs.debughero.dev
 
-This repository contains release files only. It does not contain source
-code.
+The release workflow updates the formula. Do not change it by hand.
