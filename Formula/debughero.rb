@@ -5,20 +5,20 @@
 class Debughero < Formula
   desc "Remote debugger for Go services in Kubernetes"
   homepage "https://debughero.dev"
-  version "0.1.0-rc.9"
+  version "0.2.0-rc.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/debughero-labs/releases/releases/download/v0.1.0-rc.9/debughero_0.1.0-rc.9_darwin_amd64.tar.gz"
-      sha256 "dedb56477da687cc055dd453a29592c78768a2447df40dcec7f9453e79651a7a"
+      url "https://github.com/debughero-labs/releases/releases/download/v0.2.0-rc.1/debughero_0.2.0-rc.1_darwin_amd64.tar.gz"
+      sha256 "089f1d7500e3686aec8d0e1478f884b9c44912df59955ac9b90331502c0c678a"
 
       def install
         bin.install "debugctl", "debugd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/debughero-labs/releases/releases/download/v0.1.0-rc.9/debughero_0.1.0-rc.9_darwin_arm64.tar.gz"
-      sha256 "709e31aa5f501cfdbfe3d1de03d700928301466b84d2b6a3bc9a6aef4e30e7c3"
+      url "https://github.com/debughero-labs/releases/releases/download/v0.2.0-rc.1/debughero_0.2.0-rc.1_darwin_arm64.tar.gz"
+      sha256 "db317b21ebd6b7b2876909ec707292f04d4ae2ebff3e38613f36679c702b6bc6"
 
       def install
         bin.install "debugctl", "debugd"
@@ -28,15 +28,15 @@ class Debughero < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/debughero-labs/releases/releases/download/v0.1.0-rc.9/debughero_0.1.0-rc.9_linux_amd64.tar.gz"
-      sha256 "e40a172a378d122b9c932da9559e4bc984199487cc70ed481fae7c474c76e000"
+      url "https://github.com/debughero-labs/releases/releases/download/v0.2.0-rc.1/debughero_0.2.0-rc.1_linux_amd64.tar.gz"
+      sha256 "cc7ff81b76a8f7b591645ab524b3b56f41dc4f24ce3ef568da7ef1e467ee1687"
       def install
         bin.install "debugctl", "debugd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/debughero-labs/releases/releases/download/v0.1.0-rc.9/debughero_0.1.0-rc.9_linux_arm64.tar.gz"
-      sha256 "d020008c7b60e79b4ea47a309f4e78c6575db53e752bca653cc0eceb4163401b"
+      url "https://github.com/debughero-labs/releases/releases/download/v0.2.0-rc.1/debughero_0.2.0-rc.1_linux_arm64.tar.gz"
+      sha256 "ab754f54c49aa4933b9d8cfdd83f2036501968402a8257fe405d5e30a7d3667e"
       def install
         bin.install "debugctl", "debugd"
       end
